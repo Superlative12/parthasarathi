@@ -6,6 +6,8 @@ asks before anything irreversible, and answers in short, plain words.
 
 **Download:** [`parthasarathi-claude-kit.zip`](parthasarathi-claude-kit.zip)
 
+**New here? Read the guide:** [`parthasarathi-kit-guide.zip`](parthasarathi-kit-guide.zip) holds a beginner-friendly guide in two forms: `GUIDE.md` (plain text, readable anywhere) and `guide.html` (open in your browser: search, a "What do I want to do?" finder, collapsible sections, reading tracker). It explains every rule, every tool and 35 everyday scenarios in plain English. Same password as the kit.
+
 > The zip is password protected (AES-256). Ask the owner for the password.
 > Built-in unzip tools can't open AES zips. Use a free tool: [7-Zip](https://www.7-zip.org/), PeaZip or WinRAR on Windows; [Keka](https://www.keka.io/) or The Unarchiver on macOS; `7z x` (p7zip) on Linux.
 
@@ -70,7 +72,3 @@ Prefer to do it by hand? Follow `hooks-setup.md`.
 ## Uninstall
 
 The installer saves a backup in `~/.claude/kit-backups/<date>/`. Restore those files, or delete the kit files and remove the `meter.py` lines (hooks and `statusLine`) from `~/.claude/settings.json`.
-
-## Older versions
-
-Earlier releases are in this repository's commit history.
